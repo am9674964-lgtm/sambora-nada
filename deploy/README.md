@@ -1,0 +1,5 @@
+# NADA Beta deployment
+
+1. Create a Hugging Face Gradio Space on ZeroGPU if eligible; do not purchase hardware without approval. Set a private HF_TOKEN secret with approved model read access. Upload the four files in deploy/space to the Space root (not the folder). Validate build and real Hindi generation, WAV and MP3. Gradio runtime, CUDA, and dependencies are not yet verified. Never commit credentials. The selected Rudra F1 is inferred from the user's first-new-variant selection. Verify against the local approved sample if needed.
+2. Set site/space.json url to the real HTTPS *.hf.space origin after verification. Connect GitHub to Cloudflare Pages; main branch, no framework, no build command, output directory site. Without an endpoint the frontend explicitly disables generation. The embedded studio uses the Space service and is subject to its quota and access policy. No permanent free capacity is guaranteed.
+3. Review privacy, model license/access conditions, shared resource limits, mobile browsers, security and output consistency before promoting beyond beta. Speed, pitch, emotion controls and other languages are deferred. No audio files are committed.
