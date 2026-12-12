@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+outputs/
+models/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.wav
+*.mp3
+.cache/
