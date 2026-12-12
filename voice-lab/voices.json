@@ -1,0 +1,32 @@
+{
+  "shree_ram": {
+    "name": "Shree Ram",
+    "gender": "male",
+    "description": "A mature male speaker with a deep, steady resonant voice, measured pace, calm authority, precise articulation, gentle warmth and restrained expressiveness."
+  },
+  "sita": {
+    "name": "Sita",
+    "gender": "female",
+    "description": "A female speaker with a soft clear sweet voice, gentle pace, compassionate warmth, quiet dignity and inner firmness."
+  },
+  "krishna": {
+    "name": "Krishna",
+    "gender": "male",
+    "description": "A male speaker with a melodious resonant voice, fluid rhythmic phrasing, joyful warmth, expressive intonation and thoughtful clarity."
+  },
+  "radha": {
+    "name": "Radha",
+    "gender": "female",
+    "description": "A female speaker with a melodious emotionally expressive voice, tender phrasing, affectionate warmth and graceful variation in intonation."
+  },
+  "rudra": {
+    "name": "Rudra",
+    "gender": "male",
+    "description": "A male speaker with a very deep chest-resonant voice, powerful thunderous projection, deliberate emphatic phrasing and precise intelligible articulation without screaming or distortion."
+  },
+  "parvati": {
+    "name": "Parvati",
+    "gender": "female",
+    "description": "A mature female speaker with a rich warm resonant voice, maternal affection, composed pacing, protective strength and confident articulation."
+  }
+}
