@@ -1,0 +1,7 @@
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.46.1
+protobuf==4.25.9
+soundfile
+numpy<2
+git+https://github.com/huggingface/parler-tts.git
