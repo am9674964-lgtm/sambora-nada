@@ -2,7 +2,25 @@
   "shree_ram": {
     "name": "Shree Ram",
     "gender": "male",
-    "description": "A youthful yet mature male voice with a naturally deep, rounded and resonant tone. Exceptionally gentle, serene, melodious and compassionate. Speak with graceful dignity, sincere affection, quiet confidence and a subtle warmth of a smile. Maintain clear articulation, natural pauses and smooth expressive intonation. Convey strength without harshness, authority without arrogance, and depth without heaviness. Clean, natural human speech without artificial echo or theatrical exaggeration."
+    "description": "Aman speaks in a deep, resonant voice with calm, gentle delivery and a dignified, composed expression. He speaks at a moderate natural conversational pace, with clear pronunciation and brief natural pauses.",
+    "base_speaker": "Aman",
+    "selected_variant": "N1",
+    "language": "hi",
+    "review_status": "user_approved_pilot_sample",
+    "model": "ai4bharat/indic-parler-tts",
+    "seed": 42,
+    "description_suffix": " The recording is very clear and close, with no background noise.",
+    "synthesis": "continuous; native punctuation; no artificial speed or pitch manipulation",
+    "pilot": {
+      "source": "voice-lab/shree_ram_natural_pilot.py",
+      "sample": "nada_ram_natural_pilot/shree_ram_N1.wav",
+      "text": "जब जीवन में कठिनाइयाँ आएँ, तब धैर्य बनाए रखो। सत्य के मार्ग पर दृढ़ता से आगे बढ़ो।",
+      "duration_seconds": 5.99,
+      "generation_seconds": 10.68,
+      "device": "Tesla T4",
+      "metrics_source": "user-provided Colab output",
+      "note": "Approved Hindi sample only; consistency on other texts/languages remains untested. Audio is not committed."
+    }
   },
   "sita": {
     "name": "Sita",
