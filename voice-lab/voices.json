@@ -40,7 +40,20 @@
   "rudra": {
     "name": "Rudra",
     "gender": "male",
-    "description": "A male speaker with a very deep chest-resonant voice, powerful thunderous projection, deliberate emphatic phrasing and precise intelligible articulation without screaming or distortion."
+    "description": "Rohit speaks in a rich, resonant male voice with strong projection and commanding energy. His speech flows smoothly at a natural conversational pace, with clear connected words and brief pauses at sentence boundaries.",
+    "base_speaker": "Rohit",
+    "selected_variant": "F1",
+    "language": "hi",
+    "review_status": "user_selected_f1_assumed_first_new_variant",
+    "model": "ai4bharat/indic-parler-tts",
+    "seed": 42,
+    "description_suffix": " The recording is very clear and close, with no background noise.",
+    "synthesis": "continuous; native punctuation; no artificial speed or pitch manipulation",
+    "pilot": {
+      "source": "voice-lab/rudra_fluency_pilot.py",
+      "sample": "nada_rudra_fluency/Rudra_F1.wav",
+      "note": "First new variant inferred from user selection; no F1 timing or audio provided in chat. Original comparison plays first if present."
+    }
   },
   "parvati": {
     "name": "Parvati",
